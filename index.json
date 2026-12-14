@@ -1,0 +1,29 @@
+{
+  "name": "NameOverride",
+  "id": "com.mi-0698.nameoverride",
+  "url": "https://mi-0698.github.io/nameoverride/index.json",
+  "author": "mi00",
+  "packages": {
+    "com.mi-0698.nameoverride": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.mi-0698.nameoverride",
+          "version": "1.0.0",
+          "displayName": "NameOverride",
+          "description": "",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/nameoverride/releases/download/v1.0.0/com.mi-0698.nameoverride-1.0.0.zip",
+          "zipSHA256": "15d4b6636404714c7a4ac84da1d43570a6bb31e4976ce9d3f238d43278c5e95f"
+        }
+      }
+    }
+  }
+}
