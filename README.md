@@ -1,6 +1,6 @@
 # NameOverride
 
-Unity / VRChat tool package.
+アップロード時やプレイモード時に名前を設定した名前に置き換えます
 
 ## Package Info
 - **Package Name**: `com.mi-0698.nameoverride`
